@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Portifolio || Carlos</title>
+</head>
+<body>
+    <!-- Cabelhoi \ menu -->
+     <header>
+        <div class="container nav">
+          <div class="brand">
+            <div class="logo" aria-hidden="true"></div>
+            <span>CARLOS</span>
+          </div>
+          <nav>
+            <button class="hamb" id="btnMenu" arian-label="abrir menu">==</button>
+            <div class="links" id="menulinks" role="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habilidades">habilidades</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+          </nav>        
+        </div>
+     </header>
+     <!--HERO / CARD -->
+     <main class="hero" id="inicio"> 
+        <div class="container hero-wrap">
+            <h1>OLÁ eu sou<span style="background: linear-gradient(135deg,var, var(--brand), var(brand)); -webkit-background-clip: text;
+            background-clip: text; color: transparent; ">Carlos</span>
+            </h1>
+            <p>Estudante/desenvolvedor/a iniciante. este e um portfolio simples feito com
+                <strong>HTML</strong>, <strong>CSS</strong> e <strong>javascript-puro</strong> ideal para começar.
+            </p>
+            <div class="cta">
+                <a href="#projetos" class="btn primary">ver projetos</a>
+                <a href="#contato" class="btn">Falar Comigo</a>
+                <a href="#" class="btn" id="btnCV" download>Baixar CV</a>
+            </div>
+        </div>
+        <div>
+            <!-- Troque a imagem: salve uma foto em /img/minha-foto.jpg
+            ou ajuste o caminho -->
+            <div class="portraint"title="minha foto"></div>
+        </div>
+     </main>
+     <!-- sobre mim -->
+      <section id="sobre"> 
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <p class="section-sub">meu nome e carlos, 
+                meu genero e masculino,
+                 tenho 16 anos,
+                 estudo no colegio estadual genoveva rezende carneiro no periodo matutino,
+                 gosto de progamar, 
+                 faço curso profisionalizante no Senai, 
+                 procuro minha primeira vaga de emprego nessa area </p>
+        </div>
+
+      </section>
+      <!-- HABILIDADES -->
+       <section id="habilidades">
+        <div class="container">
+            <h2 class="section-title">habilidades</h2>
+            <p class="section-sub">Lista de Tudo que ja estudei e o n que esta estudando</p>
+            <div class="chip">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">javaScrip</span>
+                <span class="chip">git & Github</span>
+                <span class="chip">Phyton</span>
+                <span class="chip">Logica de programação</span>
+            </div>
+        </div>
+
+       </section>
+       <!-- PROJETOS -->
+        <section id="projetos">
+            <div class="container">
+                <h2 class="section-title">Projetos</h2>
+                <p class="section-sub">trabalhos realizados na aula, desafios e paginas</p>
+                <div class="grid">
+                    <!-- Card 1-->
+                     <article class="card">
+                        <div class="thumb">Imagem do projeto (300x150)</div>
+                        <h3>projeto 1 - pagina simples</h3>
+                        <p>uma landing page basica com HTML e CSS</p>
+                        <div class="action">
+                            <a href="#" class="btn" target="_blank" rel="noopener">ver demo</a>
+                            <a href="#" class="btn" target="_blank" rel="noopener">codigo</a>
+                        </div>
+                     </article>
+                     <!-- Card 2-->
+                      <article>
+                        <div class="thumb">imagem do projeto (300x150)</div>
+                        <h3>projeto 2 - contador </h3>
+                        <p>UM contador simples feito com javaScript (incrementa e zera), </p>
+                        <a href="#" class="btn" target="_blank" rel="noopener">ver demo</a>*-
+                        <a href="#" class="btn" target="_blank" rel="noopener">codigo</a>
+                        <div class="actions"></div>
+                      </article>
+                       <!-- Card 3-->
+                       <article>
+                        <div class="thumb">imagem do projeto (300x150)</div>
+                        <h3>projeto 3 - numero secreto </h3>
+                        <p>um jogo no qual vc tem que adivinhar secreto de 0 a 10 </p>
+                        <a href="#" class="btn" target="_blank" rel="noopener">ver demo</a>
+                        <a href="#" class="btn" target="_blank" rel="noopener">codigo</a>
+                        </article>
+                </div>
+            </div>
+        </section>
+        <!-- CONTATO -->
+         <section id="Contato">
+            <div class="container">
+                <h2 class="section-title">Contato</h2>
+                <p class="section-sub">preencha o formulario para gerar um email </p>
+                <form action="" id="formContato">
+                    <label for="">
+                        Nome
+                        <input type="text" id="nome" placeholder="Digite seu nome" required >
+                    </label>
+                        <label for="">
+                            email
+                            <input type="email" id="email" placeholder="email@gmail.com" required>  
+                    </label>
+                    <label for="">
+                        Mensagem  
+                    </label>
+                    <textarea name="" id="Mensagem" placeholder="Digite sua mensagem..."></textarea>
+                </label>
+                <button class="btn primary"type="submit" >ENVIAR</button>
+                <p class="help">nenhum dado e salvo - e apenas para facilitar o envio</p>
+                </form>
+            </div>
+         </section>
+         <footer>
+            <div class="container">
+                <span id="ano">@</span>.feito com HTML, CSS e JavaScript 
+            </div>
+         </footer>
+</body>
+</html>
